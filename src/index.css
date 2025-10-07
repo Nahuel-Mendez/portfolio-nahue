@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+body {
+  @apply bg-neutral-950 text-neutral-200;
+}
+
+.container {
+  @apply mx-auto max-w-6xl px-4;
+}
+.card {
+  @apply bg-neutral-900 border border-neutral-800 rounded-2xl;
+}
+.btn {
+  @apply inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-neutral-100 text-neutral-900 font-medium hover:opacity-90 transition;
+}
+.btn-secondary {
+  @apply bg-neutral-800 text-neutral-100;
+}
+.link {
+  @apply text-sky-400 hover:underline;
+}
